@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emin Su Tesisat | Ankara Yenimahalle Sıhhi Tesisat</title>
+    <style>
+        /* Modern & Clean CSS Reset & Variables */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            --primary: #0052cc;
+            --secondary: #00a3bf;
+            --dark: #1e293b;
+            --light: #f8fafc;
+            --accent: #25d366; /* WhatsApp Green */
+            --call: #0ea5e9; /* Call Blue */
+        }
+
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 5px solid var(--secondary);
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            color: #ffffff;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #93c5fd;
+            margin-bottom: 30px;
+            font-weight: 500;
+        }
+
+        /* Quick Action Buttons */
+        .cta-container {
+            display: block;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+
+        .btn {
+            display: block;
+            text-align: center;
+            padding: 15px 20px;
+            margin: 12px 0;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            text-decoration: none;
+            color: white;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        .btn-call {
+            background-color: var(--call);
+        }
+
+        .btn-whatsapp {
+            background-color: var(--accent);
+        }
+
+        /* Services Section */
+        .section {
+            padding: 40px 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: 1.6rem;
+            color: #0f172a;
+            margin-bottom: 25px;
+            text-align: center;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 4px;
+            background-color: var(--secondary);
+            border-radius: 2px;
+        }
+
+        .services-grid {
+            background: white;
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        .service-item {
+            display: block;
+            padding: 12px 0;
+            border-bottom: 1px solid #e2e8f0;
+            font-size: 1.1rem;
+            color: #334155;
+        }
+
+        .service-item:last-child {
+            border-bottom: none;
+        }
+
+        .service-item span {
+            color: var(--primary);
+            margin-right: 10px;
+            font-weight: bold;
+        }
+
+        /* Info Block */
+        .info-card {
+            background: white;
+            border-radius: 16px;
+            padding: 25px;
+            margin-top: 30px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            border-left: 5px solid var(--primary);
+        }
+
+        .info-row {
+            margin-bottom: 15px;
+        }
+
+        .info-row:last-child {
+            margin-bottom: 0;
+        }
+
+        .info-label {
+            font-weight: bold;
+            color: #475569;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .info-value {
+            font-size: 1.1rem;
+            color: #0f172a;
+            margin-top: 2px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 0.9rem;
+            color: #64748b;
+            background-color: #f1f5f9;
+            margin-top: 40px;
+            border-top: 1px solid #e2e8f0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero / Başlık Bölümü -->
+    <div class="hero">
+        <h1>Emin Su Tesisat</h1>
+        <p>Ankara Yenimahalle Hızlı & Güvenilir Sıhhi Tesisat Çözümleri</p>
+        
+        <!-- Hızlı İletişim Butonları -->
+        <div class="cta-container">
+            <a href="tel:+905345271132" class="btn btn-call">📞 Tıkla, Hemen Ara</a>
+            <a href="https://wa.me/905345271132?text=Merhaba,%20tesisat%20hizmeti%20almak%20istiyorum." target="_blank" class="btn btn-whatsapp">💬 WhatsApp'tan Yazın</a>
+        </div>
+    </div>
+
+    <!-- Hizmetler ve Bilgiler -->
+    <div class="section">
+        <h2 class="section-title">Hizmetlerimiz</h2>
+        <div class="services-grid">
+            <div class="service-item"><span>✓</span> Su Kaçağı Tespiti ve Tamiri</div>
+            <div class="service-item"><span>✓</span> Tıkanıklık Açma (Mutfak, Banyo, Tuvalet)</div>
+            <div class="service-item"><span>✓</span> Musluk, Batarya ve Klozet Tamir & Montajı</div>
+            <div class="service-item"><span>✓</span> Petek Temizliği ve Kombi Tesisatı Bakımı</div>
+            <div class="service-item"><span>✓</span> Boru Döşeme, Yenileme ve Komple Tesisat İşleri</div>
+            <div class="service-item"><span>✓</span> Acil Sıhhi Tesisat Arıza Onarımı</div>
+        </div>
+
+        <!-- İletişim Detay Kartı -->
+        <div class="info-card">
+            <div class="info-row">
+                <div class="info-label">Çalışma Saatleri</div>
+                <div class="info-value">7/24 Acil Hizmet ve Kesintisiz Destek</div>
+            </div>
+            <div class="info-row">
+                <div class="info-label">Adres</div>
+                <div class="info-value">Demetgül Mah. 417. Sk. Akyüzler Apt. No: 7/C<br>Demetevler, Yenimahalle / Ankara</div>
+            </div>
+            <div class="info-row">
+                <div class="info-label">Telefon & WhatsApp</div>
+                <div class="info-value">0534 527 11 32</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Alt Bilgi -->
+    <footer>
+        <p>&copy; 2026 Emin Su Tesisat. Tüm Hakları Saklıdır.</p>
+        <p style="font-size: 0.8rem; margin-top: 5px; color: #94a3b8;">Yenimahalle / Ankara Sıhhi Tesisat Ustası</p>
+    </footer>
+
+</body>
+</html>
